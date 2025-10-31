@@ -1,0 +1,9 @@
+# Configuration file with sensitive credentials. DO NOT COMMIT.
+config.php
+
+# Vendor directories (if using a dependency manager like Composer)
+/vendor/
+
+# Log files
+*.log
+error_log
